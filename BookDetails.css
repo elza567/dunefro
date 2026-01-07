@@ -1,0 +1,243 @@
+/* ===============================
+   WRAPPER
+================================ */
+.details-wrapper {
+  max-width: 1000px;
+  margin: 25px auto;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+/* ===============================
+   BACK LINK
+================================ */
+.back-link {
+  font-weight: bold;
+  color: #0d3b66;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   MAIN CARD
+================================ */
+.details-card {
+  display: flex;
+  gap: 35px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  margin-top: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  overflow: visible; /* IMPORTANT for like button */
+}
+
+/* ===============================
+   IMAGE
+================================ */
+.book-img {
+  width: 300px;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* ===============================
+   INFO SECTION
+================================ */
+.info {
+  flex: 1;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.book-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #0d3b66;
+  margin-bottom: 6px;
+}
+
+/* ===============================
+   BOOK ID (DARK & CLEAR)
+================================ */
+.book-id {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+/* ===============================
+   META DETAILS
+================================ */
+.meta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 25px;
+  margin-bottom: 16px;
+}
+
+.meta p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.meta span {
+  font-weight: bold;
+  color: #333;
+}
+
+/* ===============================
+   PRICE
+================================ */
+.price {
+  font-size: 26px;
+  color: #198754;
+  margin: 8px 0;
+}
+
+/* ===============================
+   STATUS
+================================ */
+.status {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.status.available {
+  color: green;
+}
+
+.status.not {
+  color: red;
+}
+
+/* ===============================
+   REVIEW
+================================ */
+.review {
+  margin: 15px 0;
+}
+
+.review h3 {
+  color: #0d3b66;
+  margin-bottom: 6px;
+}
+
+.review p {
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+  flex-wrap: wrap; /* prevents hiding */
+}
+
+.rent-btn {
+  padding: 8px 16px;
+  background: #0d3b66;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.rent-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   LIKE BUTTON (FINAL FIX)
+================================ */
+.like-btn {
+  font-size: 26px;
+  background: #ffffff;
+  border: 2px solid #0d3b66;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  flex-shrink: 0; /* VERY IMPORTANT */
+  z-index: 5;
+}
+
+.like-btn:hover {
+  background: #0d3b66;
+  color: #ffffff;
+}
+
+/* ===============================
+   RATING
+================================ */
+.rating {
+  font-size: 22px;
+  color: #f4b400;
+  margin-bottom: 15px;
+}
+
+/* ===============================
+   COMMENT BOX
+================================ */
+.comment h3 {
+  color: #0d3b66;
+  margin-bottom: 6px;
+}
+
+.comment textarea {
+  width: 100%;
+  height: 90px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  font-family: Georgia;
+}
+
+.comment button {
+  margin-top: 8px;
+  padding: 6px 14px;
+  background: #0d3b66;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.comment-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+/* ===============================
+   BOTTOM NAVIGATION
+================================ */
+.bottom-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 22px;
+}
+
+.bottom-nav button {
+  padding: 6px 16px;
+  background: #0d3b66;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+

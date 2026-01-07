@@ -1,0 +1,140 @@
+/* FORCE GEORGIA FONT (override global Poppins) */
+.profile-layout,
+.profile-layout * {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+/* MAIN LAYOUT */
+.profile-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* LEFT SIDEBAR – BIGGER */
+.profile-sidebar {
+  width: 180px;
+  background: #0d3b66;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 45px;
+  gap: 40px;
+}
+
+.sidebar-icon {
+  cursor: pointer;
+  text-align: center;
+  font-size: 30px; /* icon size */
+}
+
+.sidebar-icon span {
+  display: block;
+  font-size: 18px; /* text size */
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* RIGHT CONTENT */
+.profile-content {
+  flex: 1;
+  padding: 50px 70px;
+    background: linear-gradient(
+      135deg,
+      #eef2f7 0%,
+      #f8fafc 100%
+    );
+  }
+  
+
+
+/* HEADING */
+.profile-heading {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* WHITE CARD */
+.profile-card {
+  background: #fff;
+  max-width: 600px;
+  padding: 35px 45px;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* PROFILE IMAGE */
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 30px;
+  border: 4px solid #0d3b66;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* DETAILS */
+.profile-card p {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  font-size: 17px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+
+.profile-card p:last-child {
+  border-bottom: none;
+}
+
+.profile-card span {
+  font-weight: bold;
+  color: #0d3b66;
+}
+
+/* EDIT FORM */
+.profile-form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-form input {
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.profile-form input:focus {
+  outline: none;
+  border-color: #0d3b66;
+}
+
+/* SAVE BUTTON */
+.profile-form button {
+  margin-top: 18px;
+  padding: 13px;
+  border: none;
+  border-radius: 25px;
+  background: #0d3b66;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.profile-form button:hover {
+  opacity: 0.9;
+}
+
+.profile-card span {
+  font-weight: bold;
+  color: #0d3b66;
+}
+
+

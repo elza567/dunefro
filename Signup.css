@@ -1,0 +1,140 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= PAGE BACKGROUND ================= */
+.auth-wrapper {
+  min-height: 100vh;
+  background: #e6eff6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= CARD ================= */
+.auth-card {
+  width: 750px;
+  height: 520px;
+  background: #ffffff;
+  display: flex;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+/* Signup card */
+.auth-card.large {
+  width: 750px;
+  height: 620px;
+}
+
+/* ================= LEFT SIDE ================= */
+.auth-left {
+  width: 50%;
+  padding: 40px;
+}
+
+.signup-title {
+  font-size: 28px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* ================= RIGHT SIDE ================= */
+.auth-right {
+  width: 50%;
+  padding: 40px;
+}
+
+/* FULL WIDTH CENTER */
+.auth-right.full {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FORM */
+.auth-right.full form {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 35px; /* ✅ Name box korach thazhe */
+}
+
+/* INPUTS */
+.auth-right input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+}
+
+.auth-right input:focus {
+  outline: none;
+  border-color: #0d3b66;
+}
+
+/* ================= TERMS ================= */
+/* ===== FINAL TERMS ALIGNMENT FIX ===== */
+.terms {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 18px 1fr; /* checkbox width + text */
+  align-items: center;
+  column-gap: 6px;                 /* 👈 VERY SMALL GAP */
+  margin: 6px 0 10px;
+}
+
+.terms input[type="checkbox"] {
+  margin: 0;
+  width: 18px;
+  height: 16px;
+}
+
+.terms label {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+/* ================= BUTTON ================= */
+.auth-right button {
+  width: 100%;
+  padding: 12px;
+  background: #0d3b66;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.auth-right button:hover {
+  background: #092c4c;
+}
+
+/* ================= SWITCH ================= */
+.switch {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.switch a {
+  color: #0d3b66;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* FORCE space above FIRST input (Name box) */
+.auth-right.full form input:first-of-type {
+  margin-top: 25px;
+}
